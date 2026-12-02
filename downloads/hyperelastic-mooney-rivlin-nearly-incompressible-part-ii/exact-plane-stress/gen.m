@@ -1,6 +1,6 @@
 %*** gen ***
-E=4;                % Young modulus
-nu=0.495;           % Poisson ratio
+E=4;                % Young's modulus
+nu=0.495;           % Poisson's ratio
 
 A10=0.48;           % Mooney-Rivlin 
 A01=0.11;           % material constants

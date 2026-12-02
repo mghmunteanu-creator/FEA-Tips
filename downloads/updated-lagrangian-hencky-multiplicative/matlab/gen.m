@@ -1,12 +1,12 @@
 % *** gen ***
 %==========================================================================
-% It generates input data for a rectangular cross-section cantilevr beam:
+% It generates input data for a rectangular cross-section cantilever beam:
 %   L  - beam length
 %   H  - cross-section height
 %   th - cross-section width
-%   E  - Young modulus
-%   nu - Poison ratio
-%   nL - number of elements on beam lenght
+%   E  - Young's modulus
+%   nu - Poisson's ratio
+%   nL - number of elements on beam length
 %   nH - number of elements on beam height
 %   F  - Force acting on the free end
 %==========================================================================

@@ -9,10 +9,10 @@ iplane=2;           % 1 - J=1 approximation
 figure(5)
 clf, hold on, grid on, axis('equal')
 gen
-S=zeros(neq,1);                 % nodal displacemens for the current load step
+S=zeros(neq,1);                 % nodal displacements for the current load step
 St=zeros(neq,nstep);            % nodal displacements for all load steps
 strnt=zeros(4*nel,4,nstep+1);   % Green-Lagrange strain for all elements & for all load steps
-sigmt=zeros(4*nel,4,nstep+1);   % 2nd Piola-Kirchh0ff stresses for all elements & for all load steps
+sigmt=zeros(4*nel,4,nstep+1);   % 2nd Piola-Kirchhoff stresses for all elements & for all load steps
 for istep=1:nstep
     error=1;
     iter=0;

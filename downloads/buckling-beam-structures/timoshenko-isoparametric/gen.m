@@ -1,13 +1,13 @@
 % *** gen ***
 %==========================================================================
-% It generates input data for a cantilevr beam:
+% Input data for a beam clamped at one end and transversely supported at the other:
 %   Lb- length of the beam
 %   E - Young's modulus
 %   G - Shear modulus
 %   A - cross-section area
 %   A0- shear area
 %   I - geometrical inertia moment of cross-section
-%   H - horizontal force applied on the cantilever free end
+%   H - horizontal force applied at the transversely supported end
 %==========================================================================
 % x, y  contain x and y nodal coordinates 
 %
@@ -31,10 +31,10 @@ Lb=1000;       % beam length
 width=20;      % width of the rectangular cross-section
 th=20;         % thickness of the rectangular cross-section
 E=2e5;         % Young's modulus
-G=E/2.5;       % transversal modulus of elasticity
+G=E/2.5;       % shear modulus
 
 nnd=100;          % number of nodes
-nel=nnd-1;       % number of beam elemens
+nel=nnd-1;       % number of beam elements
 neq=3*nnd;
 %--------------------------------------------------------------------------
 A=width*th;

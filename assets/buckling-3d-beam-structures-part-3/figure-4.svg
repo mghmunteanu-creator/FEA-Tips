@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 340" role="img" aria-label="Beam with a fixed axial location at the left support and axial sliding at the right support; v,w and psi x restrained at both ends">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs>
+<rect width="1320" height="340" fill="white"/>
+<g fill="none" stroke="#111" stroke-width="3">
+<path d="M480 86H820V172H480z"/><path d="M450 129H880" marker-end="url(#arrow)"/><path d="M480 195V35" marker-end="url(#arrow)"/>
+<path d="M480 172l-22 37h44zM450 217h60"/>
+<path d="M820 172l-22 37h44z"/><circle cx="808" cy="218" r="7"/><circle cx="832" cy="218" r="7"/><path d="M791 231h58"/>
+<path d="M450 217l-9 10m25-10-9 10m25-10-9 10m25-10-9 10m318 4-9 10m25-10-9 10m25-10-9 10m25-10-9 10" stroke-width="1.5"/>
+<path d="M480 257v27m340-27v27M480 274H820" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M454 181Q405 130 454 70M846 181Q895 130 846 70" marker-end="url(#arrow)"/>
+</g>
+<g font-family="Georgia,serif" font-size="30" font-style="italic" fill="#111"><text x="490" y="39">y</text><text x="884" y="137">x</text><text x="642" y="310">L</text><text x="407" y="77">C</text><text x="877" y="77">C</text></g>
+<g font-family="Arial,sans-serif" font-size="25" fill="#111"><text x="30" y="78">Restrained DOFs — left support</text><text x="915" y="78">Restrained DOFs — right support</text><text x="924" y="256" font-size="22">Axial displacement is free</text></g>
+<g font-family="Georgia,serif" font-size="31" font-style="italic"><text x="170" y="131">u, v, w, ψ<tspan font-size="21" dy="7">x</tspan></text><text x="1010" y="131">v, w, ψ<tspan font-size="21" dy="7">x</tspan></text></g>
+<g fill="none" stroke="#5786a9" stroke-width="2"><path d="M330 140L458 196"/><path d="M1000 140L845 208"/></g>
+</svg>

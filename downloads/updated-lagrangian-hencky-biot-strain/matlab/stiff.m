@@ -47,10 +47,10 @@ for ie=1:nel;
         Ui=inv(U);        
         if istrain==1
             ee=logm(U);
-            Uic=Ui^2;       % Hencky strain tensor
+            Uic=Ui^2;       % Hencky branch: inverse stretch squared; strain is stored in ee
         elseif istrain==2
             ee=U-eye(2);
-            Uic=Ui;         % Biot strain tensor
+            Uic=Ui;         % Biot branch: inverse stretch; strain is stored in ee
         else
             error('Unknown strain tensor option')
         end

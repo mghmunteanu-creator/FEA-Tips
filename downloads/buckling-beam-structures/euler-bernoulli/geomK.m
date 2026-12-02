@@ -35,11 +35,12 @@ for i=1:min(8,length(is))
     str = ['Eigenvalue number ',num2str(ieigv),':',' ',num2str(dd(is(i)))];
     disp(str)
     disp(' ')
-    vc=ev(:,is(i));
-    vc(ip)=vc/max(abs(vc))*mx;
-    vc=[vc;zeros(neq,1)];
+    vcr=ev(:,is(i));
+    vc=zeros(neq,1);
+    vc(ip)=vcr/max(abs(vcr))*mx;
     xc=vc(1:3:neq);
     yc=vc(2:3:neq);
     plot(x+xc,y+yc)
+    disp('To continue, press any key')
     pause
 end

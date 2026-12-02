@@ -40,3 +40,10 @@ the Section 9.2 solver for both meshes.
 The routine uses standard MATLAB sparse-matrix operations and does not require
 `multiprod`. Compatibility with newer MATLAB releases is expected. MATLAB
 releases other than R2026a were not tested for this package.
+
+The element-wise array expansion uses `bsxfun` for MATLAB R2014b-compatible
+syntax. The compatibility substitutions were compared before and after in
+MATLAB R2026a Update 4 on the Section 9.1 default mesh, a skewed mesh and
+a reversed-node-order mesh: stiffness matrices, displacements and element
+stresses were unchanged. MATLAB R2014b was not available for execution;
+compatibility with that release remains based on syntax, not a completed run.

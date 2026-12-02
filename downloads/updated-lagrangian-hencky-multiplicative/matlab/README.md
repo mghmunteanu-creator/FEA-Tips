@@ -22,4 +22,4 @@ Executed in MATLAB R2026a: both strain options with both implementations for two
 
 `B_matrix` uses the prefactor `Ui`; `B_matrix_mult` uses `Uic` (`Ui^2` for Hencky and `Ui` for Biot), in addition to postmultiplication of its eight elementary matrices by `Fp`. These are the two implementations evaluated in the numerical comparison.
 
-In `stiff_mult`, the derivative calculation uses `J`, the Jacobian of the preceding converged configuration, even though the adjacent program comment says initial configuration. The equations and this description follow the calculation.
+In `stiff_mult`, the derivative calculation uses `J`, the Jacobian of the preceding converged configuration, consistent with the derivative expressions in the equations.

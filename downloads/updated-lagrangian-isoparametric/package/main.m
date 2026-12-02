@@ -3,7 +3,7 @@ clear
 format short e
 gen
 nstep=10;        % number of load steps
-itermax=100;	 % maximum iteration loops
+itermax=100;	 % maximum number of iterations
 tol=1e-5;        % tolerance
 St=zeros(neq,nstep+1);
 strn  =zeros(nel,3,nstep+1);

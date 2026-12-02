@@ -3,7 +3,7 @@
 ii=0;
 for i=1:nel;
 	nodo1=elem(i,1); nodo2=elem(i,2); nodo3=elem(i,3); nodo4=elem(i,4);
-    % conectivity matrix:
+    % connectivity matrix:
     ipos=[2*nodo1-1  2*nodo1  2*nodo2-1  2*nodo2  2*nodo3-1  2*nodo3  2*nodo4-1  2*nodo4];
     sel=St(ipos,istep+1);
 	xel=[x(nodo1) x(nodo2) x(nodo3) x(nodo4)]';

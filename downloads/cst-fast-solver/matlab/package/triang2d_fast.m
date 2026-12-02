@@ -17,7 +17,7 @@ x32=x(nodo3)-x(nodo2);
 x13=x(nodo1)-x(nodo3); 
 x21=x(nodo2)-x(nodo1);
         
-Ael=(x21.*y31-x13.*y12);                % element area
+Ael=(x21.*y31-x13.*y12);                % twice the signed element area
 B=zeros(3,6,nel);
 B(1,1,:)=y23./Ael; B(1,3,:)=y31./Ael; B(1,5,:)=y12./Ael;
 B(2,2,:)=x32./Ael; B(2,4,:)=x13./Ael; B(2,6,:)=x21./Ael;
@@ -49,4 +49,4 @@ toc
 tic
 S=K\F;                                      % solving the linear system
 toc
-DBt = DBt./reshape(Ath,1,1,[]);
+DBt = bsxfun(@rdivide,DBt,reshape(Ath,1,1,[]));

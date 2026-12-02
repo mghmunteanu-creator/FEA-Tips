@@ -1,12 +1,12 @@
 % *** plot_stress ***
 iedge=0;    % iedge=1 - plot element contours
-            % iedge=0 - does not plot
-istep=input('Load step [Default: nstep]: ');
+            % iedge=0 - do not plot element contours
+istep=input('Load step (Default: nstep): ');
 if length(istep)==0; istep=nstep; end
-istress=input('Stress (1-sx, 2-sy, 3-txy, 4-VM) [Default: 1]: ');
+istress=input('Stress (1-sx, 2-sy, 3-txy, 4-VM) (Default: 1): ');
 if length(istress)==0; istress=1; end
 
-scale=input('Scale [Default: 1]: ');
+scale=input('Scale (Default: 1): ');
 if length(scale)==0; scale=1; end
 
 load_step=istep
@@ -26,7 +26,7 @@ isig=istress;
 
 %==========================================================================
 % extrapolation of the stresses from Gauss points to element nodes
-% (the stresses are computed in fel_el subprogram, in Gauss points)
+% (the stresses are computed in fel_el subprogram, at Gauss points)
 
 sigmati=zeros(4*nel,1);
 
@@ -75,8 +75,8 @@ for ie=1:nel
 end
 
 %==========================================================================
-% Compute the nodal stresses performing the arithmetic average of the
-% stresses for the elements connected in the same node.
+% Compute the nodal stresses by performing the arithmetic average of the
+% stresses for the elements connected at the same node.
 
 strs=zeros(nnd,2);
 ig=0;

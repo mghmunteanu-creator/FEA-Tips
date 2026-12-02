@@ -6,8 +6,8 @@ nstep=100;              % number of load steps
 tol=1e-5;               % tolerance 
 itermax=50;             % max number of iterations
 St=zeros(neq,nstep+1);  % nodal displacements in all load steps
-strn  =zeros(2*nel,2,nstep+1);   % strains in Gauss points
-stress=zeros(2*nel,2,nstep+1);   % stresses in Gauss points
+strn  =zeros(2*nel,2,nstep+1);   % strains at Gauss points
+stress=zeros(2*nel,2,nstep+1);   % stresses at Gauss points
 figure(5), clf, hold on, grid on, axis('equal')
 plot(x/Lb,y/Lb,'k','linewidth',1)
 drawnow

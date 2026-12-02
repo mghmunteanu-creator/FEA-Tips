@@ -1,11 +1,11 @@
 %*** plot_strain ***
 iedge=0;    % iedge=1 - plot element contours
-            % iedge=0 - does not plot
-istep=input('Load step [Default: nstep]: ');
+            % iedge=0 - do not plot element contours
+istep=input('Load step (Default: nstep): ');
 if length(istep)==0; istep=nstep; end
-istrain=input('Strain (1-ex, 2-ey, 3-gxy) [Default: 1]: ');
+istrain=input('Strain (1-ex, 2-ey, 3-gxy) (Default: 1): ');
 if length(istrain)==0; istrain=1; end
-scale=input('Scale [Default: 1]: ');
+scale=input('Scale (Default: 1): ');
 if length(scale)==0; scale=1; end
 load_step=istep
 u=St(1:2:neq,istep+1);
@@ -14,7 +14,7 @@ xc=x0+u*scale;
 yc=y0+v*scale;
 %==========================================================================
 % extrapolation of the strains from Gauss points to element nodes
-% (the strains are computed in stiff subprogram, in Gauss points)
+% (the strains are computed in stiff subprogram, at Gauss points)
 strnti=zeros(4*nel,3);
 st=[1  -1  -1   1
     1   1  -1  -1]*sqrt(3)/3;
@@ -40,8 +40,8 @@ for ie=1:nel
     ig=ig+4;
 end   
 %==========================================================================
-% Compute the nodal strains performing the arithmetic average of the 
-% strains for the elements connected in the same node.
+% Compute the nodal strains by performing the arithmetic average of the 
+% strains for the elements connected at the same node.
 strs=zeros(nnd,2);
 ig=0;
 for i=1:nel

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="380" viewBox="0 0 270 380">
+<rect width="270" height="380" fill="white"/>
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 3.5L0 7Z" fill="black"/></marker></defs>
+<!-- Projection: +x up, +y down-left, +z right. Both couples give +x. -->
+<g fill="none" stroke="black" stroke-linecap="round">
+<path d="M135 330V140" stroke-width="4"/>
+<path d="M135 135V18M135 330H248M135 330L65 371" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M100 330H166M103 332L89 345M115 332L101 345M127 332L113 345M139 332L125 345M151 332L137 345M163 332L149 345" stroke-width="2"/>
+<!-- Two perpendicular rigid levers, each of length ell. -->
+<path d="M88 168L182 112M75 140H195" stroke-width="4"/>
+<!-- y lever: +z at +y, -z at -y -->
+<path d="M88 168H146M182 112H124" stroke-width="2.4" marker-end="url(#a)"/>
+<!-- z lever: +y at -z, -y at +z -->
+<path d="M75 140L28 168M195 140L242 112" stroke-width="2.4" marker-end="url(#a)"/>
+<!-- Lever dimensions -->
+<path d="M75 140V90M195 140V90M75 95H195M71 99L79 91M191 99L199 91" stroke-width=".9"/>
+<path d="M88 168H54M182 112H148M54 168L148 112M50 164L58 172M144 108L152 116" stroke-width=".9"/>
+</g>
+<g font-family="Times New Roman,serif" font-style="italic" font-size="23" fill="black">
+<text x="145" y="28">x</text><text x="249" y="336">z</text><text x="45" y="378">y</text>
+<text x="132" y="87">ℓ</text><text x="87" y="127">ℓ</text>
+<text x="149" y="187">F</text><text x="108" y="111">F</text><text x="12" y="187">F</text><text x="245" y="111">F</text>
+</g>
+</svg>

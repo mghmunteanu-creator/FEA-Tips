@@ -141,7 +141,7 @@ K(:,loc)  =0;                                       % nodal constraints
 K(loc,loc)=eye(length(loc));                        %
 F(loc,:)  =0;                                       %
 t1=toc;
-disp(['Generation of finite element & assembling: ',num2str(t1),' sec'])
+disp(['Element matrix generation and assembly: ',num2str(t1),' sec'])
 tic
 S=K\F;                                              % solve the linear system     					
 t2=toc;

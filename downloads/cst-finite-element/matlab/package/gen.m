@@ -5,7 +5,7 @@
 %   H  - beam height
 %   th - thickness
 %   E  - Young's modulus
-%   nu - Poisson ratio
+%   nu - Poisson's ratio
 %   nL - number of subdivisions along the beam length
 %   nH - number of subdivisions through the beam height
 %==========================================================================
