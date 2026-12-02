@@ -41,3 +41,20 @@ article :is(p, li, td, figcaption, blockquote) a:not(:where(nav a, .download-car
 .katex .fea-math-bold-italic .mathit{font-weight:700;font-style:italic}
 .katex .mathbb,.katex .mathcal{font-style:italic}
 .katex .fea-numeral{font-family:KaTeX_Main!important;font-style:normal!important}
+
+/* In-text addendum references; contents and navigation retain their own sizing. */
+.scientific-article p a:is(
+  [href$="/second-piola-kirchhoff-physical-interpretation/"], [href$="/second-piola-kirchhoff-physical-interpretation"],
+  [href$="/updated-lagrangian-3d-beam-curvature-addendum/"], [href$="/updated-lagrangian-3d-beam-curvature-addendum"],
+  [href$="/axisymmetric-bodies-updated-lagrangian-simplified/"], [href$="/axisymmetric-bodies-updated-lagrangian-simplified"],
+  [href$="/equivalent-plastic-strain/"], [href$="/equivalent-plastic-strain"],
+  [href$="/differential-euler-almansi-strain-tensor/"], [href$="/differential-euler-almansi-strain-tensor"],
+  [href$="/buckling-3d-beams-curvature-tensor/"], [href$="/buckling-3d-beams-curvature-tensor"],
+  [href$="/buckling-3d-beams-timoshenko-cubic/"], [href$="/buckling-3d-beams-timoshenko-cubic"],
+  [href$="/buckling-3d-beam-variable-moments/"], [href$="/buckling-3d-beam-variable-moments"],
+  [href$="/virtual-rotation-variation-rotation-vector/"], [href$="/virtual-rotation-variation-rotation-vector"],
+  [href$="/load-stiffness-matrix/"], [href$="/load-stiffness-matrix"]
+) {
+  font-size: 1.15em !important;
+  font-weight: 800 !important;
+}
